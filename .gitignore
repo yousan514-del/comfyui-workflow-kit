@@ -1,0 +1,15 @@
+# Generated output
+output/
+previews/*.mp4
+previews/*.webm
+
+# Large model files (never commit)
+*.safetensors
+*.ckpt
+*.pt
+*.gguf
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
